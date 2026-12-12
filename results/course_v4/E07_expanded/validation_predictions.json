@@ -1,0 +1,44 @@
+[
+  {
+    "video_id": "v_BodyWeightSquats_g11_c01",
+    "true": 1,
+    "predicted": 1,
+    "confidence": 0.987144947052002,
+    "correct": true
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g16_c01",
+    "true": 1,
+    "predicted": 1,
+    "confidence": 0.9806709289550781,
+    "correct": true
+  },
+  {
+    "video_id": "v_JumpingJack_g12_c01",
+    "true": 0,
+    "predicted": 2,
+    "confidence": 0.4899531602859497,
+    "correct": false
+  },
+  {
+    "video_id": "v_JumpingJack_g20_c01",
+    "true": 0,
+    "predicted": 0,
+    "confidence": 0.6559185981750488,
+    "correct": true
+  },
+  {
+    "video_id": "v_Lunges_g11_c02",
+    "true": 2,
+    "predicted": 2,
+    "confidence": 0.8129470944404602,
+    "correct": true
+  },
+  {
+    "video_id": "v_Lunges_g21_c01",
+    "true": 2,
+    "predicted": 2,
+    "confidence": 0.7906140685081482,
+    "correct": true
+  }
+]

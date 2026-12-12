@@ -1,0 +1,56 @@
+{
+  "commands": [
+    {
+      "command": [
+        "scripts/verify_v4.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"verified_video_predictions\": 20, \"group_disjoint\": true, \"frozen_checkpoint_hash\": true}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scripts/verify_final.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"verified_test_predictions\": 3, \"historical_demo_predictions_unchanged\": 15, \"source_group_disjoint\": true, \"checkpoint_sha256\": \"e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964\", \"training_performed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scripts/rebuild_v4.py",
+        "--run",
+        "E07_expanded",
+        "--output",
+        "data/reproduction/E07.npz"
+      ],
+      "exit_code": 0,
+      "stdout": "Rebuilt training and validation only: data\\reproduction\\E07.npz\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scripts/demo_v4.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "stdout": "usage: demo_v4.py [-h] [--output OUTPUT] [--workspace WORKSPACE]\n                  [--results RESULTS] [--test-manifest TEST_MANIFEST]\n\nRender genuine frozen clip predictions, without duplicating independent\nsources.\n\noptions:\n  -h, --help            show this help message and exit\n  --output OUTPUT\n  --workspace WORKSPACE\n  --results RESULTS\n  --test-manifest TEST_MANIFEST\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  ],
+  "rebuilt_arrays_exact": true,
+  "teacher_source_absent": true,
+  "trained": false,
+  "authorized_assets_restored_privately_for_verification": true,
+  "upload_package_still_omits_poses": true
+}

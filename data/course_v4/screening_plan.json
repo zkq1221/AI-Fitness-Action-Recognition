@@ -1,0 +1,41 @@
+{
+  "reserved_test_groups": [
+    "UCF101:JumpingJack:g13",
+    "UCF101:BodyWeightSquats:g15",
+    "UCF101:Lunges:g16"
+  ],
+  "development_candidates": {
+    "JumpingJack": {
+      "train": [
+        4
+      ],
+      "val": [
+        12
+      ]
+    },
+    "BodyWeightSquats": {
+      "train": [
+        2,
+        5,
+        13
+      ],
+      "val": [
+        11,
+        14
+      ]
+    },
+    "Lunges": {
+      "train": [
+        3,
+        4,
+        5,
+        9,
+        19
+      ],
+      "val": [
+        6
+      ]
+    }
+  },
+  "policy": "Same visible_chain_v2 numeric rule plus visual action review; split fixed before training; all nine exposed test groups excluded from development and fresh testing."
+}

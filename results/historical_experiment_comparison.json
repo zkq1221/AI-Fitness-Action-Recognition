@@ -1,0 +1,44 @@
+[
+  {
+    "run": "E01_baseline",
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5555555555555555,
+    "diagnosis": "Initial real-video professor baseline",
+    "change": "Three output classes; shared visibility-aware preprocessing",
+    "interpretation": "Two of three validation videos correct; squat remains confused with lunge. No demonstrated validation gain from weighting or smoothing. Small validation set limits conclusions. Freeze the earliest baseline on the accuracy tie; do not tune on held-out outcomes."
+  },
+  {
+    "run": "E02_balanced",
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5555555555555555,
+    "diagnosis": "E01 misclassified the validation squat as lunge; train windows were 17/34/67, suggesting imbalance as one plausible cause.",
+    "change": "Only change: inverse training-window-frequency class weights in cross entropy.",
+    "interpretation": "Two of three validation videos correct; squat remains confused with lunge. No demonstrated validation gain from weighting or smoothing. Small validation set limits conclusions. Freeze the earliest baseline on the accuracy tie; do not tune on held-out outcomes."
+  },
+  {
+    "run": "E03_balanced_sg",
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5555555555555555,
+    "diagnosis": "E02 still predicts the validation squat as lunge (2/3 correct); weighting alone did not resolve it. Test whether reducing pose-coordinate fluctuations helps; this is a hypothesis, not a proven cause.",
+    "change": "Only change from E02: Savitzky-Golay filtering of reliable runs, window up to 11 and polynomial order 3.",
+    "interpretation": "Two of three validation videos correct; squat remains confused with lunge. No demonstrated validation gain from weighting or smoothing. Small validation set limits conclusions. Freeze the earliest baseline on the accuracy tie; do not tune on held-out outcomes."
+  },
+  {
+    "run": "E04_lstm",
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5555555555555555,
+    "diagnosis": "Development validation squat g16 is confused with lunge by E01-E03. Test temporal state modeling rather than flattened positions. Old test data is historical only.",
+    "change": "Replace flatten-MLP with single-layer LSTM hidden32 and final-state linear head. Same E01 input, optimizer, split, seed, epochs and loss.",
+    "interpretation": "Validation remains 2/3 correct (macro F1 55.56%). No demonstrated gain over E01. Training-window accuracy reaches 100% by epoch 30 without a validation-video improvement. Retain earliest best checkpoint (epoch 1). Prefer the existing E01 on the accuracy tie; no new-test tuning.",
+    "parameters": 17123
+  },
+  {
+    "run": "E05_gru",
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5555555555555555,
+    "diagnosis": "E04 reaches 100% training-window accuracy by epoch 30 but validation-video accuracy remains 66.67%; compare a smaller gated recurrent architecture with otherwise identical settings. No historical test predictions used for selection.",
+    "change": "Replace flatten-MLP with single-layer GRU hidden32 and final-state linear head. Same E01 input, optimizer, split, seed, epochs and loss.",
+    "interpretation": "Validation remains 2/3 correct (macro F1 55.56%). No demonstrated gain over E01. Training-window accuracy reaches 100% by epoch 30 without a validation-video improvement. Retain earliest best checkpoint (epoch 1). Prefer the existing E01 on the accuracy tie; no new-test tuning.",
+    "parameters": 12867
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "diagnosis": "Coordinate inputs may encode view-dependent pose differences. Test explicit joint angles, bilateral asymmetry, feet spacing and velocity alongside coordinates with unchanged data and optimizer.",
+  "change": "Append 10 geometry/velocity features and 10 support indicators per frame to E07 coordinates. Same hidden layers and training settings; wider input changes parameter count.",
+  "result": {
+    "jumping_jack": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "squat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "lunge": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8222222222222223,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8222222222222223,
+      "support": 6.0
+    },
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "interpretation_next": "Geometry plus support indicators also score 5/6: no incremental validation gain over E07. Preserve this negative ablation; do not deploy extra features without demonstrated benefit.",
+  "settings": {
+    "epochs": 30,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "selection": "video-level validation accuracy; earliest tie"
+  },
+  "baseline_source_sha256": "d32a6f6eb6d619cf9fdd0a566983abac2239e809e93e0bb1a639e31e7db5d10b"
+}

@@ -1,0 +1,171 @@
+{
+  "duration_seconds": 100.28,
+  "decoded_frames": 2507,
+  "source_groups": 12,
+  "clips": 16,
+  "timeline": [
+    {
+      "video_id": "v_JumpingJack_g09_c01",
+      "start_seconds": 0.0,
+      "end_seconds": 3.12,
+      "source_group": "UCF101:JumpingJack:g09",
+      "true": 0,
+      "predicted": 0,
+      "confidence": 0.7121841311454773,
+      "correct": true
+    },
+    {
+      "video_id": "v_JumpingJack_g18_c01",
+      "start_seconds": 3.12,
+      "end_seconds": 6.2,
+      "source_group": "UCF101:JumpingJack:g18",
+      "true": 0,
+      "predicted": 2,
+      "confidence": 0.6188095808029175,
+      "correct": false
+    },
+    {
+      "video_id": "v_JumpingJack_g21_c01",
+      "start_seconds": 6.2,
+      "end_seconds": 9.32,
+      "source_group": "UCF101:JumpingJack:g21",
+      "true": 0,
+      "predicted": 2,
+      "confidence": 0.3951946496963501,
+      "correct": false
+    },
+    {
+      "video_id": "v_JumpingJack_g22_c01",
+      "start_seconds": 9.32,
+      "end_seconds": 12.28,
+      "source_group": "UCF101:JumpingJack:g22",
+      "true": 0,
+      "predicted": 0,
+      "confidence": 0.7374817728996277,
+      "correct": true
+    },
+    {
+      "video_id": "v_BodyWeightSquats_g06_c01",
+      "start_seconds": 12.28,
+      "end_seconds": 19.44,
+      "source_group": "UCF101:BodyWeightSquats:g06",
+      "true": 1,
+      "predicted": 1,
+      "confidence": 0.7501129508018494,
+      "correct": true
+    },
+    {
+      "video_id": "v_BodyWeightSquats_g12_c01",
+      "start_seconds": 19.44,
+      "end_seconds": 28.92,
+      "source_group": "UCF101:BodyWeightSquats:g12",
+      "true": 1,
+      "predicted": 1,
+      "confidence": 0.9648081064224243,
+      "correct": true
+    },
+    {
+      "video_id": "v_BodyWeightSquats_g12_c02",
+      "start_seconds": 28.92,
+      "end_seconds": 34.64,
+      "source_group": "UCF101:BodyWeightSquats:g12",
+      "true": 1,
+      "predicted": 1,
+      "confidence": 0.9731292724609375,
+      "correct": true
+    },
+    {
+      "video_id": "v_BodyWeightSquats_g12_c03",
+      "start_seconds": 34.64,
+      "end_seconds": 39.44,
+      "source_group": "UCF101:BodyWeightSquats:g12",
+      "true": 1,
+      "predicted": 1,
+      "confidence": 0.9835238456726074,
+      "correct": true
+    },
+    {
+      "video_id": "v_BodyWeightSquats_g15_c01",
+      "start_seconds": 39.44,
+      "end_seconds": 45.12,
+      "source_group": "UCF101:BodyWeightSquats:g15",
+      "true": 1,
+      "predicted": 1,
+      "confidence": 0.9868611693382263,
+      "correct": true
+    },
+    {
+      "video_id": "v_BodyWeightSquats_g23_c01",
+      "start_seconds": 45.12,
+      "end_seconds": 47.2,
+      "source_group": "UCF101:BodyWeightSquats:g23",
+      "true": 1,
+      "predicted": 1,
+      "confidence": 0.6763240694999695,
+      "correct": true
+    },
+    {
+      "video_id": "v_Lunges_g10_c01",
+      "start_seconds": 47.2,
+      "end_seconds": 57.44,
+      "source_group": "UCF101:Lunges:g10",
+      "true": 2,
+      "predicted": 2,
+      "confidence": 0.4630886912345886,
+      "correct": true
+    },
+    {
+      "video_id": "v_Lunges_g12_c01",
+      "start_seconds": 57.44,
+      "end_seconds": 67.52,
+      "source_group": "UCF101:Lunges:g12",
+      "true": 2,
+      "predicted": 1,
+      "confidence": 0.8927066922187805,
+      "correct": false
+    },
+    {
+      "video_id": "v_Lunges_g12_c02",
+      "start_seconds": 67.52,
+      "end_seconds": 78.04,
+      "source_group": "UCF101:Lunges:g12",
+      "true": 2,
+      "predicted": 1,
+      "confidence": 0.8366302847862244,
+      "correct": false
+    },
+    {
+      "video_id": "v_Lunges_g12_c03",
+      "start_seconds": 78.04,
+      "end_seconds": 88.16,
+      "source_group": "UCF101:Lunges:g12",
+      "true": 2,
+      "predicted": 1,
+      "confidence": 0.8822402954101562,
+      "correct": false
+    },
+    {
+      "video_id": "v_Lunges_g16_c01",
+      "start_seconds": 88.16,
+      "end_seconds": 98.36,
+      "source_group": "UCF101:Lunges:g16",
+      "true": 2,
+      "predicted": 2,
+      "confidence": 0.8163086175918579,
+      "correct": true
+    },
+    {
+      "video_id": "v_Lunges_g20_c01",
+      "start_seconds": 98.36,
+      "end_seconds": 100.28,
+      "source_group": "UCF101:Lunges:g20",
+      "true": 2,
+      "predicted": 1,
+      "confidence": 0.6594515442848206,
+      "correct": false
+    }
+  ],
+  "checkpoint_sha256": "e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964",
+  "sha256": "89f74c92b3098cb687442faae738743b4acc34eddef9ed9f3c2bd3cd39b7586c",
+  "disclosure": "16 clips from 12 groups. 3 frozen-model held-out clips; the remaining clips are historical exposed demonstrations. Sequential test additions are not a wholly new cohort. Never pool historical demo outcomes with test metrics."
+}

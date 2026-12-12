@@ -1,0 +1,40 @@
+[
+  {
+    "video_id": "v_JumpingJack_g13_c01",
+    "action": "JumpingJack",
+    "group": 13,
+    "keypoints_path": "data/course_v4/candidates/v_JumpingJack_g13_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 0.0, 'reliable_chain_fraction': 0.0, 'left_chain_fraction': 0.0, 'right_chain_fraction': 0.0, 'low_confidence_or_outside_fraction': 1.0}"
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g15_c01",
+    "action": "BodyWeightSquats",
+    "group": 15,
+    "keypoints_path": "data/course_v4/candidates/v_BodyWeightSquats_g15_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 1.0,
+      "right_chain_fraction": 0.0,
+      "low_confidence_or_outside_fraction": 0.1523687580025608,
+      "neutral_mask_fraction_after_short_gaps": 0.1513017498932992
+    }
+  },
+  {
+    "video_id": "v_Lunges_g16_c01",
+    "action": "Lunges",
+    "group": 16,
+    "keypoints_path": "data/course_v4/candidates/v_Lunges_g16_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 0.8941176470588236,
+      "left_chain_fraction": 0.6509803921568628,
+      "right_chain_fraction": 0.6352941176470588,
+      "low_confidence_or_outside_fraction": 0.08187759952465835,
+      "neutral_mask_fraction_after_short_gaps": 0.08033273915626857
+    }
+  }
+]

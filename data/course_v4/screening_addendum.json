@@ -1,0 +1,15 @@
+{
+  "reason": "Most first-clip lunge candidates fail quality; inspect a different clip from two unused source groups before training. Never count multiple clips from one group as independent.",
+  "candidates": [
+    {
+      "group": 2,
+      "clip": 2,
+      "split": "train"
+    },
+    {
+      "group": 11,
+      "clip": 2,
+      "split": "val"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "video_id": "v_BodyWeightSquats_g16_c01",
+    "true": 1,
+    "predicted": 2,
+    "confidence": 0.9803648591041565,
+    "correct": false
+  },
+  {
+    "video_id": "v_JumpingJack_g20_c01",
+    "true": 0,
+    "predicted": 0,
+    "confidence": 0.6385695338249207,
+    "correct": true
+  },
+  {
+    "video_id": "v_Lunges_g21_c01",
+    "true": 2,
+    "predicted": 2,
+    "confidence": 0.8794419765472412,
+    "correct": true
+  }
+]

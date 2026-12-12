@@ -1,0 +1,50 @@
+{
+  "labels": {
+    "jumping_jack": 0,
+    "squat": 1,
+    "lunge": 2
+  },
+  "length": 30,
+  "feature_dim": 119,
+  "feature_mode": "combined",
+  "smooth": false,
+  "class_balanced_loss": false,
+  "feature_names": [
+    "left_knee_rad",
+    "right_knee_rad",
+    "knee_asymmetry_rad",
+    "ankle_distance_torso",
+    "ankle_height_difference_torso",
+    "left_arm_rad",
+    "right_arm_rad",
+    "left_hip_rad",
+    "right_hip_rad",
+    "mean_joint_speed_torso_per_second"
+  ],
+  "manifest_sha256": "42c94eecb2185658bb7cf37272a8bfd50ffaae75463fa3c94f04edaa9b21feb1",
+  "statistics": "training only; geometry moments use observed support only; missing standardized geometry zero with explicit support indicators",
+  "feature_mean": [
+    2.092151641845703,
+    2.198777198791504,
+    0.2690098285675049,
+    1.0845472812652588,
+    0.13508756458759308,
+    1.4361381530761719,
+    0.8876352906227112,
+    2.282527208328247,
+    2.4240176677703857,
+    2.060018539428711
+  ],
+  "feature_scale": [
+    0.5821517705917358,
+    0.633955180644989,
+    0.24194222688674927,
+    0.4431219696998596,
+    0.11525210738182068,
+    0.7179323434829712,
+    0.5047104358673096,
+    0.5741159319877625,
+    0.6174476146697998,
+    2.390249252319336
+  ]
+}

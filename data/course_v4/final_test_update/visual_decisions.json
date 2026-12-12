@@ -1,0 +1,44 @@
+[
+  {
+    "video_id": "v_JumpingJack_g09_c01",
+    "class_id": 0,
+    "source_group": "UCF101:JumpingJack:g09",
+    "split": "test",
+    "keypoints_path": "data/course_v4/final_test_update/v_JumpingJack_g09_c01.npz",
+    "keypoints_sha256": "305a50384d02bcc403497afcc5da923a17617710c947b38b906cab1672fd4cf9",
+    "video_sha256": "3af7c5e8954c08f89be577af9bb19a7acefcfa63679700f4eebc5e5f3d4dddd0",
+    "video_relative_to_workspace": "private_videos/UCF101/selected_verified/UCF-101/JumpingJack/v_JumpingJack_g09_c01.avi",
+    "status": "accepted",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 1.0,
+      "right_chain_fraction": 0.9354838709677419,
+      "low_confidence_or_outside_fraction": 0.021179537308569567,
+      "neutral_mask_fraction_after_short_gaps": 0.020527859237536656
+    },
+    "windows": 4,
+    "visual_review": "All 93 frames inspected: one foreground person performs conventional jumping jacks outdoors; full body and feet visible. Low resolution and minor joint uncertainty remain."
+  },
+  {
+    "video_id": "v_JumpingJack_g23_c01",
+    "class_id": 0,
+    "source_group": "UCF101:JumpingJack:g23",
+    "split": "test",
+    "keypoints_path": "data/course_v4/final_test_update/v_JumpingJack_g23_c01.npz",
+    "keypoints_sha256": "303ce692f46dc58fcc3e4d2d0741c0ca771936f098e537dbabdbc2bddfe766ad",
+    "video_sha256": "a22fd7eadfc80c3ff6aa2499ad52ceb199f4cd55a97f5b408d594ca3f0b93bf9",
+    "video_relative_to_workspace": "private_videos/UCF101/selected_verified/UCF-101/JumpingJack/v_JumpingJack_g23_c01.avi",
+    "status": "rejected_visual",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 0.9882352941176471,
+      "left_chain_fraction": 0.9176470588235294,
+      "right_chain_fraction": 0.9764705882352941,
+      "low_confidence_or_outside_fraction": 0.06702317290552584,
+      "neutral_mask_fraction_after_short_gaps": 0.05953654188948307
+    },
+    "windows": 2,
+    "visual_review": "All 85 frames inspected; both shoes repeatedly intersect the bottom image boundary, confirmed in native-resolution frame 0. Reject despite numeric pass, before classifier inference."
+  }
+]

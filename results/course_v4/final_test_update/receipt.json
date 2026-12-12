@@ -1,0 +1,8 @@
+{
+  "checkpoint_sha256_before": "e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964",
+  "checkpoint_sha256_after": "e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964",
+  "trained": false,
+  "tuned": false,
+  "newly_scored_videos": 1,
+  "all_accepted_predictions_retained": true
+}

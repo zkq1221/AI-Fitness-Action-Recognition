@@ -1,0 +1,16 @@
+[
+  {
+    "video_id": "v_BodyWeightSquats_g15_c01",
+    "true": 1,
+    "predicted": 1,
+    "confidence": 0.9868611693382263,
+    "correct": true
+  },
+  {
+    "video_id": "v_Lunges_g16_c01",
+    "true": 2,
+    "predicted": 2,
+    "confidence": 0.8163086175918579,
+    "correct": true
+  }
+]

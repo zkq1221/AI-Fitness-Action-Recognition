@@ -1,0 +1,168 @@
+[
+  {
+    "video_id": "v_JumpingJack_g04_c01",
+    "action": "JumpingJack",
+    "group": 4,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_JumpingJack_g04_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 1.0, 'reliable_chain_fraction': 0.7037037037037037, 'left_chain_fraction': 0.018518518518518517, 'right_chain_fraction': 0.6851851851851852, 'low_confidence_or_outside_fraction': 0.22053872053872053}"
+  },
+  {
+    "video_id": "v_JumpingJack_g12_c01",
+    "action": "JumpingJack",
+    "group": 12,
+    "split": "val",
+    "keypoints": "data/course_v4/candidates/v_JumpingJack_g12_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 0.9894736842105263,
+      "left_chain_fraction": 0.9894736842105263,
+      "right_chain_fraction": 0.9263157894736842,
+      "low_confidence_or_outside_fraction": 0.026475279106858055,
+      "neutral_mask_fraction_after_short_gaps": 0.022966507177033493
+    }
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g02_c01",
+    "action": "BodyWeightSquats",
+    "group": 2,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_BodyWeightSquats_g02_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.7450980392156863,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.028223410576351752,
+      "neutral_mask_fraction_after_short_gaps": 0.027332144979203804
+    }
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g05_c01",
+    "action": "BodyWeightSquats",
+    "group": 5,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_BodyWeightSquats_g05_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.647887323943662,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.05548442168160478,
+      "neutral_mask_fraction_after_short_gaps": 0.05505761843790013
+    }
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g13_c01",
+    "action": "BodyWeightSquats",
+    "group": 13,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_BodyWeightSquats_g13_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.0,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.18993506493506493,
+      "neutral_mask_fraction_after_short_gaps": 0.1893939393939394
+    }
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g11_c01",
+    "action": "BodyWeightSquats",
+    "group": 11,
+    "split": "val",
+    "keypoints": "data/course_v4/candidates/v_BodyWeightSquats_g11_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.0,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.09390198279087168,
+      "neutral_mask_fraction_after_short_gaps": 0.09352787130564909
+    }
+  },
+  {
+    "video_id": "v_BodyWeightSquats_g14_c01",
+    "action": "BodyWeightSquats",
+    "group": 14,
+    "split": "val",
+    "keypoints": "data/course_v4/candidates/v_BodyWeightSquats_g14_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.9363636363636364,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.07300275482093664,
+      "neutral_mask_fraction_after_short_gaps": 0.07300275482093664
+    }
+  },
+  {
+    "video_id": "v_Lunges_g03_c01",
+    "action": "Lunges",
+    "group": 3,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g03_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 0.9448818897637795, 'reliable_chain_fraction': 0.421259842519685, 'left_chain_fraction': 0.2125984251968504, 'right_chain_fraction': 0.33070866141732286, 'low_confidence_or_outside_fraction': 0.29694583631591503}"
+  },
+  {
+    "video_id": "v_Lunges_g04_c01",
+    "action": "Lunges",
+    "group": 4,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g04_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 1.0, 'reliable_chain_fraction': 0.366412213740458, 'left_chain_fraction': 0.366412213740458, 'right_chain_fraction': 0.0, 'low_confidence_or_outside_fraction': 0.2826740689336109}"
+  },
+  {
+    "video_id": "v_Lunges_g05_c01",
+    "action": "Lunges",
+    "group": 5,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g05_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 1.0, 'reliable_chain_fraction': 0.46443514644351463, 'left_chain_fraction': 0.12552301255230125, 'right_chain_fraction': 0.46443514644351463, 'low_confidence_or_outside_fraction': 0.3110181311018131}"
+  },
+  {
+    "video_id": "v_Lunges_g09_c01",
+    "action": "Lunges",
+    "group": 9,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g09_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 0.917098445595855, 'reliable_chain_fraction': 0.12435233160621761, 'left_chain_fraction': 0.09844559585492228, 'right_chain_fraction': 0.05181347150259067, 'low_confidence_or_outside_fraction': 0.3765112262521589}"
+  },
+  {
+    "video_id": "v_Lunges_g19_c01",
+    "action": "Lunges",
+    "group": 19,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g19_c01.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 0.6307692307692307, 'reliable_chain_fraction': 0.6307692307692307, 'left_chain_fraction': 0.6269230769230769, 'right_chain_fraction': 0.6307692307692307, 'low_confidence_or_outside_fraction': 0.3717948717948718}"
+  },
+  {
+    "video_id": "v_Lunges_g06_c01",
+    "action": "Lunges",
+    "group": 6,
+    "split": "val",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g06_c01.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 1.0,
+      "right_chain_fraction": 0.0,
+      "low_confidence_or_outside_fraction": 0.2636602242901456,
+      "neutral_mask_fraction_after_short_gaps": 0.2579336673824863
+    }
+  }
+]

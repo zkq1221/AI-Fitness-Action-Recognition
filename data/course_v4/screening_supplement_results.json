@@ -1,0 +1,27 @@
+[
+  {
+    "video_id": "v_Lunges_g02_c02",
+    "action": "Lunges",
+    "group": 2,
+    "split": "train",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g02_c02.npz",
+    "status": "rejected_numeric",
+    "reason": "V2 quality gate failed: {'detected_fraction': 0.7083333333333334, 'reliable_chain_fraction': 0.1488095238095238, 'left_chain_fraction': 0.1488095238095238, 'right_chain_fraction': 0.005952380952380952, 'low_confidence_or_outside_fraction': 0.49476911976911975}"
+  },
+  {
+    "video_id": "v_Lunges_g11_c02",
+    "action": "Lunges",
+    "group": 11,
+    "split": "val",
+    "keypoints": "data/course_v4/candidates/v_Lunges_g11_c02.npz",
+    "status": "numeric_pass_visual_pending",
+    "quality": {
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.37344398340248963,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.04954105369043128,
+      "neutral_mask_fraction_after_short_gaps": 0.04928957626053062
+    }
+  }
+]

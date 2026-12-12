@@ -1,0 +1,38 @@
+{
+  "groups": [
+    9,
+    23
+  ],
+  "clip": "c01",
+  "policy": {
+    "version": "visible_chain_v2",
+    "visibility_threshold": 0.5,
+    "max_gap_seconds": 0.12,
+    "minimum_detected_fraction": 0.95,
+    "minimum_reliable_chain_fraction": 0.8,
+    "left_chain": [
+      11,
+      13,
+      15,
+      23,
+      25,
+      27
+    ],
+    "right_chain": [
+      12,
+      14,
+      16,
+      24,
+      26,
+      28
+    ],
+    "persistent_uncertainty": "neutral_zero_mask_not_anatomical_imputation",
+    "savgol_max_window": 11,
+    "savgol_polyorder": 3,
+    "ground_anchor": false
+  },
+  "checkpoint_sha256": "e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964",
+  "stopping_rule": "Review both predeclared cached numeric-pass candidates; retain every accepted prediction, regardless of outcome. No model tuning.",
+  "prior_contact_sheet_review": "g02/03/05/08/10/11/17/19 cropped; g06 multiple foreground people; g04/13/24 known numeric failures; g25 resembles training g01 room/person so conservatively excluded. g09/23 not used in development or prior classifier predictions.",
+  "independence_limit": "Source-group disjoint, not certified participant-disjoint; cached pose screening predates model freeze."
+}

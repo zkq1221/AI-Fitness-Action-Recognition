@@ -1,0 +1,65 @@
+{
+  "diagnosis": "E06 obtains 50 percent on six validation videos. Test whether three additional independent squat training groups reduce confusion without changing validation or optimizer.",
+  "change": "Add quality-approved training source groups; keep E06 validation set and all training settings.",
+  "result": {
+    "jumping_jack": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "squat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "lunge": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8222222222222223,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8222222222222223,
+      "support": 6.0
+    },
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "interpretation_next": "Three additional squat training groups improve matched validation from 3/6 to 5/6 (+33.33 percentage points). Small validation sample and class imbalance remain; select this simpler coordinate MLP on the tie.",
+  "settings": {
+    "epochs": 30,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "selection": "video-level validation accuracy; earliest tie"
+  },
+  "baseline_source_sha256": "d32a6f6eb6d619cf9fdd0a566983abac2239e809e93e0bb1a639e31e7db5d10b"
+}

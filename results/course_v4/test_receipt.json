@@ -1,0 +1,6 @@
+{
+  "checkpoint_sha256": "e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964",
+  "fresh_groups": 2,
+  "no_tuning_after_test": true,
+  "historical_metrics_not_pooled_with_fresh": true
+}

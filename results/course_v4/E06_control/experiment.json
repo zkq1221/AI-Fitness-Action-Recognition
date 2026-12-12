@@ -1,0 +1,65 @@
+{
+  "diagnosis": "Old validation comprised only three videos. Establish an original-training control on the expanded fixed validation set before testing data or features.",
+  "change": "Original 15 training videos; expanded fixed validation set. Same professor MLP and optimizer.",
+  "result": {
+    "jumping_jack": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "squat": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "lunge": {
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1-score": 0.5714285714285714,
+      "support": 2.0
+    },
+    "accuracy": 0.5,
+    "macro avg": {
+      "precision": 0.4666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.41269841269841273,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 0.4666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.41269841269841273,
+      "support": 6.0
+    },
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "interpretation_next": "Original 15 training videos score 3/6 on expanded validation. This is the matched control, not the old 3-video validation result.",
+  "settings": {
+    "epochs": 30,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "selection": "video-level validation accuracy; earliest tie"
+  },
+  "baseline_source_sha256": "d32a6f6eb6d619cf9fdd0a566983abac2239e809e93e0bb1a639e31e7db5d10b"
+}

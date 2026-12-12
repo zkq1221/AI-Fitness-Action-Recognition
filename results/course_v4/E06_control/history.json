@@ -1,0 +1,212 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.5698453198044987,
+    "val_loss": 1.21611750125885,
+    "train_window_accuracy": 0.8389830508474576,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.12423804118219069,
+    "val_loss": 1.2632856369018555,
+    "train_window_accuracy": 0.9491525423728814,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.04021469410508871,
+    "val_loss": 1.6465294361114502,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.015095401476374117,
+    "val_loss": 1.8121219873428345,
+    "train_window_accuracy": 0.9915254237288136,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.005004246299889065,
+    "val_loss": 1.7727546691894531,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.0038572604988969987,
+    "val_loss": 1.838684320449829,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.0012901977426767097,
+    "val_loss": 1.9139680862426758,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.0007832919344132356,
+    "val_loss": 1.968292236328125,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.0006332137198700428,
+    "val_loss": 1.9955430030822754,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.0005526397973141176,
+    "val_loss": 2.004426956176758,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.00047319565733926276,
+    "val_loss": 2.020336627960205,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.0004189603762716939,
+    "val_loss": 2.0267248153686523,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.0003738789799449555,
+    "val_loss": 2.0346336364746094,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.00034169432306583274,
+    "val_loss": 2.041910171508789,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.00031499312393923714,
+    "val_loss": 2.060218334197998,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.00029222734106736163,
+    "val_loss": 2.07686185836792,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.000273691998376369,
+    "val_loss": 2.096339464187622,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.0002546956559437943,
+    "val_loss": 2.11334228515625,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.0002385073087880609,
+    "val_loss": 2.1297528743743896,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.00022432865166515742,
+    "val_loss": 2.1453351974487305,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.00021105984465605816,
+    "val_loss": 2.1591925621032715,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.00019942364636690244,
+    "val_loss": 2.177091360092163,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.00018712991386872984,
+    "val_loss": 2.189795732498169,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.0001768076948237495,
+    "val_loss": 2.198174476623535,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.0001668015818537797,
+    "val_loss": 2.210007667541504,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.00015429487886988575,
+    "val_loss": 2.2155916690826416,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.00014445977063525973,
+    "val_loss": 2.2254085540771484,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.0001390509560686473,
+    "val_loss": 2.2366836071014404,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.0001293558130258797,
+    "val_loss": 2.245569944381714,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.00012286805990004075,
+    "val_loss": 2.25773549079895,
+    "train_window_accuracy": 1.0,
+    "val_video_accuracy": 0.5
+  }
+]

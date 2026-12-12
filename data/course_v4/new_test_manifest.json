@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "video_id": "v_BodyWeightSquats_g15_c01",
+      "class_id": 1,
+      "source_group": "UCF101:BodyWeightSquats:g15",
+      "split": "test",
+      "keypoints_path": "data/course_v4/candidates/v_BodyWeightSquats_g15_c01.npz",
+      "keypoints_sha256": "ccaea9efd00a893d387d61314b01e38e3606f3856d178b8500c27e2c0f0a6ed4",
+      "video_relative_to_workspace": "private_videos/UCF101/selected_verified/UCF-101/BodyWeightSquats/v_BodyWeightSquats_g15_c01.avi",
+      "video_sha256": "db3cc50be948c2a99375f95190a96689fedace1a1df8ffe0816b0ba50204ed95",
+      "quality": {
+        "detected_fraction": 1.0,
+        "reliable_chain_fraction": 1.0,
+        "left_chain_fraction": 1.0,
+        "right_chain_fraction": 0.0,
+        "low_confidence_or_outside_fraction": 0.1523687580025608,
+        "neutral_mask_fraction_after_short_gaps": 0.1513017498932992
+      },
+      "visual_review": "All 142 frames reviewed. Clear full-body side-view squats; far-side joints uncertain."
+    },
+    {
+      "video_id": "v_Lunges_g16_c01",
+      "class_id": 2,
+      "source_group": "UCF101:Lunges:g16",
+      "split": "test",
+      "keypoints_path": "data/course_v4/candidates/v_Lunges_g16_c01.npz",
+      "keypoints_sha256": "5dcd5a72a8473d9dc7903dd3bb9670267ba04b7dcf09ee8d193078f8abdb1a4e",
+      "video_relative_to_workspace": "private_videos/UCF101/selected_verified/UCF-101/Lunges/v_Lunges_g16_c01.avi",
+      "video_sha256": "181cdc7aec923f6327f4509c0453065dbd6fd8856ba6699f898c1d2fe99eff6e",
+      "quality": {
+        "detected_fraction": 1.0,
+        "reliable_chain_fraction": 0.8941176470588236,
+        "left_chain_fraction": 0.6509803921568628,
+        "right_chain_fraction": 0.6352941176470588,
+        "low_confidence_or_outside_fraction": 0.08187759952465835,
+        "neutral_mask_fraction_after_short_gaps": 0.08033273915626857
+      },
+      "visual_review": "All 255 frames reviewed. Foreground weighted walking lunges; background seated person and brief lower-frame foot-edge proximity. Not every landmark reliable."
+    }
+  ],
+  "scope": "Two new groups only, no valid JumpingJack holdout. Not a complete three-class test. Participant identity unknown.",
+  "selection_sha256": "fbdcf56a7b0857bbadf0094834a3cc6691f86469e89896a6bcc2e56e334b805e"
+}

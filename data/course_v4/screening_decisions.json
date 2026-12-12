@@ -1,0 +1,11 @@
+{
+  "development_candidates": 15,
+  "numeric_rejects": 7,
+  "approved_additions": 6,
+  "additional_manual_exclusions": {
+    "v_Lunges_g06_c01": "Numeric pass, but head cropped during standing phases in source preview. Excluded before training, not based on model predictions.",
+    "v_BodyWeightSquats_g14_c01": "Possible shared gym/performer with exposed historical Lunges g20. Conservatively excluded before training. Identity is not proven."
+  },
+  "authoritative_approved_records": "development_manifest.json",
+  "note": "Supplemental explanatory screening record; original frozen development manifest remains unchanged."
+}
