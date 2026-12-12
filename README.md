@@ -1,18 +1,19 @@
 # Upload package notice
 
-Not uploaded. Keep Private pending explicit owner approval and rights review.
+Uploaded to the private GitHub repository. Keep it private pending owner approval and rights review.
 Raw video, demo, faces/screenshots, professor source and rights-uncleared poses are absent.
 The commands below require authorized poses/tensors at the documented relative paths.
 Restore E06/E07/E08 NPZs to verify stored predictions; or rebuild them from authorized raw
 poses in a separate reproduction copy. Missing data is intentional, not a successful rerun.
 The local complete archive supplies reproducibility assets but is NOT approved for public upload.
 PortableMLP removes the need to redistribute professor source. Local equivalence was verified.
-No repository URL is claimed. Full project tests use analytic fixtures only when assets are absent.
+Repository: https://github.com/zkq1221/AI-Fitness-Action-Recognition
+Full project tests use analytic fixtures only when assets are absent.
 
-# AI-Based Fitness Action Recognition System — course_v4
+# AI-Based Fitness Action Recognition System — course_v4_final
 
-Local review, not a completed submission.
-Original v2/v3 folders are unchanged. Historical README: docs/README_before_v4.md.
+Private repository uploaded; final course submission is still pending.
+Original v2/v3 folders are unchanged. Historical documentation is retained in the local backup.
 
 ## Actual results
 
@@ -53,7 +54,7 @@ Archived E01 metrics and confusion matrices are retained for the repository scre
 
 ## Python and installation
 
-Python 3.12.16, torch2.8 CPU, MediaPipe.10.21, numpy1.26.4.
+Python 3.12.16, PyTorch 2.8.0 CPU, MediaPipe 0.10.21, NumPy 1.26.4.
 Create the virtual environment in an ASCII path on your data drive.
 Run inside the project; commands do not depend on a fixed drive:
 
@@ -157,9 +158,10 @@ screenshots, derived poses or professor source. Do not apply Zenodo's CC license
 No self-recorded tests were supplied. Benchmark footage addresses the shortage;
 no personal excuse was invented. Instructor acceptance and media/derivative sharing
 permissions remain pending. A supplementary JumpingJack group now supplies minimal class coverage.
-GitHub is not uploaded; no URL claimed. Private is not a copyright license.
+GitHub repository uploaded as Private: https://github.com/zkq1221/AI-Fitness-Action-Recognition
+Private visibility is not a copyright license.
 Guide requests Public at final submission; owner approval and rights review are required.
-See docs/FINAL_SUBMISSION_STEPS.txt for current upload/Week14 steps.
+Submission instructions are retained locally and excluded from GitHub because they contain personal information. Week 14 requires a real repository screenshot; final submission requires the report PDF, demo MP4 and a public repository after rights review. No course submission is claimed here.
 Latest student-provided deadline: 20 December2026 23:59 (updates old PDF date).
 PDF uses rendered pages; PPT text/tables are editable. The final update passed the
 presentation finalizer and all-page visual review. Earlier v4 had a reference-font
