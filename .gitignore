@@ -16,3 +16,26 @@ __pycache__/
 reference/
 private_videos/
 cache/
+
+# Private inputs and local exports
+*.MP4
+*.MOV
+*.AVI
+*.webm
+*.m4v
+*.7z
+*.ZIP
+*.heic
+*.webp
+*.png
+!results/**/training_curves.png
+!results/**/*confusion_matrix.png
+/poses/*
+!/poses/IMG_0959.npz
+!/poses/IMG_0960.npz
+!/poses/IMG_0961.npz
+*.pem
+*.key
+*.log
+*.ppt
+*.pptm

@@ -1,0 +1,251 @@
+{
+  "checkpoint_sha256": "e03c8ae769985aba75f8b8a82870cc7cb73bcfb8f389deaeef22eb119f6be964",
+  "classes": [
+    "Jumping Jack",
+    "Squat",
+    "Lunge"
+  ],
+  "policy": {
+    "version": "visible_chain_v2",
+    "visibility_threshold": 0.5,
+    "max_gap_seconds": 0.12,
+    "minimum_detected_fraction": 0.95,
+    "minimum_reliable_chain_fraction": 0.8,
+    "left_chain": [
+      11,
+      13,
+      15,
+      23,
+      25,
+      27
+    ],
+    "right_chain": [
+      12,
+      14,
+      16,
+      24,
+      26,
+      28
+    ],
+    "persistent_uncertainty": "neutral_zero_mask_not_anatomical_imputation",
+    "savgol_max_window": 11,
+    "savgol_polyorder": 3,
+    "ground_anchor": false
+  },
+  "records": [
+    {
+      "video_id": "IMG_0959",
+      "class_id": 0,
+      "truth": "Jumping Jack",
+      "start": 3,
+      "end": 11.5,
+      "frames": 255,
+      "source_sha256": "ed3cc216b6172c16340d7482bbe85c3e0c114882588b1e2e7a0ccf1d9e330e14",
+      "keypoints_path": "poses/IMG_0959.npz",
+      "keypoints_sha256": "5c02b8d5d7adabc98486cd899edb2f57981b0dced805b7a245a9f5d258639b21",
+      "predicted": "Jumping Jack",
+      "confidence": 0.6255160570144653,
+      "correct": true,
+      "scores": [
+        0.6255160570144653,
+        0.07274164259433746,
+        0.3017423450946808
+      ],
+      "windows": 13,
+      "window_scores": [
+        [
+          0.5597168207168579,
+          0.06058482453227043,
+          0.37969836592674255
+        ],
+        [
+          0.7754546403884888,
+          0.00884946808218956,
+          0.21569587290287018
+        ],
+        [
+          0.8292069435119629,
+          0.01945335976779461,
+          0.15133973956108093
+        ],
+        [
+          0.7675424218177795,
+          0.054756030440330505,
+          0.17770157754421234
+        ],
+        [
+          0.765271008014679,
+          0.04290572181344032,
+          0.19182325899600983
+        ],
+        [
+          0.5053134560585022,
+          0.1035870909690857,
+          0.39109936356544495
+        ],
+        [
+          0.2238760143518448,
+          0.20670495927333832,
+          0.5694190263748169
+        ],
+        [
+          0.5245660543441772,
+          0.10536248236894608,
+          0.3700714707374573
+        ],
+        [
+          0.7417212724685669,
+          0.013880878686904907,
+          0.24439778923988342
+        ],
+        [
+          0.8140950798988342,
+          0.010684113949537277,
+          0.17522092163562775
+        ],
+        [
+          0.7744338512420654,
+          0.00950110238045454,
+          0.21606506407260895
+        ],
+        [
+          0.66541987657547,
+          0.08125261962413788,
+          0.25332748889923096
+        ],
+        [
+          0.1850912868976593,
+          0.22811871767044067,
+          0.5867900252342224
+        ]
+      ],
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 0.8862745098039215,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.0213903743315508,
+      "neutral_mask_fraction_after_short_gaps": 0.017825311942959002,
+      "valid_frames": 255
+    },
+    {
+      "video_id": "IMG_0960",
+      "class_id": 1,
+      "truth": "Squat",
+      "start": 2,
+      "end": 10.5,
+      "frames": 255,
+      "source_sha256": "338279dd5569f3a53a5ff9ed0311e6f9219ec67f5c60fb766568b991879316d5",
+      "keypoints_path": "poses/IMG_0960.npz",
+      "keypoints_sha256": "c16dd6c33b74113875d6e73f090a62b00211825568646dcbe1f1c08f2ee4876b",
+      "predicted": "Lunge",
+      "confidence": 0.6391915082931519,
+      "correct": false,
+      "scores": [
+        0.16033785045146942,
+        0.2004706859588623,
+        0.6391915082931519
+      ],
+      "windows": 13,
+      "window_scores": [
+        [
+          0.2912296652793884,
+          0.08055567741394043,
+          0.6282147169113159
+        ],
+        [
+          0.12994074821472168,
+          0.04678421467542648,
+          0.8232750296592712
+        ],
+        [
+          0.048889704048633575,
+          0.15220680832862854,
+          0.7989034652709961
+        ],
+        [
+          0.03262821584939957,
+          0.29191040992736816,
+          0.6754614114761353
+        ],
+        [
+          0.03277844563126564,
+          0.26765766739845276,
+          0.6995639204978943
+        ],
+        [
+          0.06691066920757294,
+          0.4140881597995758,
+          0.5190011858940125
+        ],
+        [
+          0.23127691447734833,
+          0.33806532621383667,
+          0.4306577444076538
+        ],
+        [
+          0.3524392545223236,
+          0.15884265303611755,
+          0.4887181222438812
+        ],
+        [
+          0.34583359956741333,
+          0.1819743812084198,
+          0.4721919894218445
+        ],
+        [
+          0.24468249082565308,
+          0.1511843204498291,
+          0.6041331887245178
+        ],
+        [
+          0.09178080409765244,
+          0.08153624832630157,
+          0.8266829252243042
+        ],
+        [
+          0.06723740696907043,
+          0.12887635827064514,
+          0.8038862943649292
+        ],
+        [
+          0.14876404404640198,
+          0.31243664026260376,
+          0.5387992858886719
+        ]
+      ],
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 1.0,
+      "left_chain_fraction": 1.0,
+      "right_chain_fraction": 1.0,
+      "low_confidence_or_outside_fraction": 0.0,
+      "neutral_mask_fraction_after_short_gaps": 0.0,
+      "valid_frames": 255
+    },
+    {
+      "video_id": "IMG_0961",
+      "class_id": 2,
+      "truth": "Lunge",
+      "start": 1.7,
+      "end": 9.5,
+      "frames": 234,
+      "source_sha256": "d2b2fa7cadfb3fe7c3aeed56b1845c1ed8593dd92d4cfef2e6fac26bc24af09c",
+      "keypoints_path": "poses/IMG_0961.npz",
+      "keypoints_sha256": "2bb671144f3ac36964bfc0c103222802681bfdc03c16198137fb1dca31604c76",
+      "predicted": null,
+      "confidence": null,
+      "correct": false,
+      "failure": "V2 quality gate failed: {'detected_fraction': 1.0, 'reliable_chain_fraction': 0.7777777777777778, 'left_chain_fraction': 0.5470085470085471, 'right_chain_fraction': 0.6965811965811965, 'low_confidence_or_outside_fraction': 0.08961408961408962}",
+      "detected_fraction": 1.0,
+      "reliable_chain_fraction": 0.7777777777777778,
+      "left_chain_fraction": 0.5470085470085471,
+      "right_chain_fraction": 0.6965811965811965,
+      "low_confidence_or_outside_fraction": 0.08961408961408962,
+      "valid_frames": 182
+    }
+  ],
+  "correct": 1,
+  "attempted": 3,
+  "classified": 2,
+  "end_to_end_success": 0.3333333333333333,
+  "classified_accuracy": 0.5
+}

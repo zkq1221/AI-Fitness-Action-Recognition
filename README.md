@@ -1,168 +1,69 @@
-# Upload package notice
+# AI-Based Fitness Action Recognition System
 
-Uploaded to the private GitHub repository. Keep it private pending owner approval and rights review.
-Raw video, demo, faces/screenshots, professor source and rights-uncleared poses are absent.
-The commands below require authorized poses/tensors at the documented relative paths.
-Restore E06/E07/E08 NPZs to verify stored predictions; or rebuild them from authorized raw
-poses in a separate reproduction copy. Missing data is intentional, not a successful rerun.
-The local complete archive supplies reproducibility assets but is NOT approved for public upload.
-PortableMLP removes the need to redistribute professor source. Local equivalence was verified.
-Repository: https://github.com/zkq1221/AI-Fitness-Action-Recognition
-Full project tests use analytic fixtures only when assets are absent.
+[GitHub 저장소](https://github.com/zkq1221/AI-Fitness-Action-Recognition)
 
-# AI-Based Fitness Action Recognition System — course_v4_final
+MediaPipe의 3차원 관절 좌표로 점핑 잭, 스쿼트, 런지를 구분한다. E07은 18편으로 학습한 MLP다. 직접 촬영한 영상은 학습이나 모델 선택에 사용하지 않았다.
 
-Private repository uploaded; final course submission is still pending.
-Original v2/v3 folders are unchanged. Historical documentation is retained in the local backup.
+## 평가 결과
 
-## Actual results
+|평가 대상|결과|해석|
+|---|---|---|
+|E07 검증|5/6 (83.33%)|매크로 F1 82.22%. 점핑 잭 한 편을 런지로 분류했다.|
+|UCF101 누적 테스트|3/3 (100%)|스쿼트와 런지를 먼저 평가하고 점핑 잭 g09를 추가했다.|
+|직접 촬영 영상 중 분류한 영상|1/2 (50%)|두 편을 분류했고 한 편은 품질 기준에 미달했다.|
+|직접 촬영 영상 전체|1/3 (33.33%)|세 번의 시도 중 한 번 정확하게 인식했다.|
 
-Classes: 0 Jumping Jack, 1 Squat, 2 Lunge. Lunge replaced Arm Raise because verified
-independent arm-raise footage was insufficient. UCF lunges include weighted variants.
+|영상|시간(초)|실제 동작|예측 동작|신뢰도|유효 프레임|
+|---|---|---|---|---:|---:|
+|IMG_0959|3.00–11.50|Jumping Jack|Jumping Jack|62.55%|255/255 (100%)|
+|IMG_0960|2.00–10.50|Squat|Lunge|63.92%|255/255 (100%)|
+|IMG_0961|1.70–9.50|Lunge|품질 미달|해당 없음|182/234 (77.78%)|
 
-15 development candidates screened: 7 numeric rejects, 2 visual/source exclusions,
-6 approved additions (3 training squats and one validation clip per class).
-Development: 18 training videos (5/8/5), 6 validation videos (2/class), all different groups.
-E06 original 15 training videos on expanded validation: 3/6, macro F1 41.27%.
-E07 expanded training, same validation/settings: 5/6, macro F1 82.22%.
-E08 adds action geometry/speed/support: 5/6, macro F1 82.22%, no incremental gain.
-Select E07 on the simpler-input tie. Improvement over E06: 33.33 percentage points.
-Earlier E01–E05 scored 2/3 on a DIFFERENT three-video validation set; retain all negatives.
+세 영상 모두 자세 검출률은 100%였다. 한쪽의 어깨, 팔꿈치, 손목, 엉덩이, 무릎, 발목이 모두 화면 안에 있고 가시성이 0.5 이상이어야 유효하다. 자세 검출률 95%와 유효 프레임 비율 80%를 모두 충족해야 분류한다. 런지에서 52프레임이 유효하지 않아 예측값이 없다. 스쿼트는 모든 프레임이 유효했지만 런지로 오분류했다.
 
-All nine exposed test groups and their clips remain excluded from development.
-Fresh reserved JumpingJack g13 failed detection (0%). Squat g15 and Lunge g16 were
-both correct. **2/2 covers only two classes, not complete three-class accuracy.**
-Group separation does not prove participant separation. No final-test tuning occurred.
-Final supplement: unused JumpingJack g09 passes unchanged numeric gates and review of
-all 93 frames. Frozen E07 predicts Jumping Jack correctly (71.22% uncalibrated softmax).
-g23 fails visual review due to clipped shoes, BEFORE prediction, despite numeric pass.
-The cumulative frozen-model test is 3/3 (one video/class), macro precision/recall/F1=1.0.
-This combines the earlier 2-video evaluation and one later video, NOT a wholly new cohort.
-Three videos cannot establish reliable generalization. All results, including failures,
-remain preserved. No training or model selection took place in final preparation.
-Demo: 100.28 seconds, H.264, 1280×720/25fps, 16 clips/12 groups: 3 frozen-model
-holdouts and 13 historical clips, visibly distinguished. Genuine offline prediction errors.
-Never use pooled demo metrics as generalization evidence.
+30 fps 원본의 시작 시각은 포함하고 종료 시각은 제외했다. 영상마다 BlazePose Heavy 추적기를 초기화했다. 연속 유효 구간을 25 Hz로 변환하고 30프레임씩 15프레임 간격으로 나눴다. 영상별로 13개 구간의 소프트맥스 점수를 평균했다. 최고 점수는 보정된 정답 확률이 아니다.
 
-## Week 14 evidence (historical baseline)
+## 설치와 기록 확인
 
-The original E01 professor MLP used three classes, 15 training videos and 3 validation
-videos. Validation accuracy was 2/3 (66.67%). Its original six-video test scored
-4/6 (66.67%), macro F1 66.67%. These test groups have since been exposed in analysis.
-Keep their historical status. Do not substitute E07's cumulative 3/3 for Week 14 results.
-Archived E01 metrics and confusion matrices are retained for the repository screenshot.
-
-## Python and installation
-
-Python 3.12.16, PyTorch 2.8.0 CPU, MediaPipe 0.10.21, NumPy 1.26.4.
-Create the virtual environment in an ASCII path on your data drive.
-Run inside the project; commands do not depend on a fixed drive:
+Python 3.12.16, PyTorch 2.8.0 CPU, MediaPipe 0.10.21, NumPy 1.26.4 환경에서 작업했다. 아래 PowerShell 명령은 저장소 루트에서 실행한다. 첫 명령은 표준 라이브러리만으로 가중치 해시와 기존 결과를 확인한다.
 
 ```powershell
-New-Item -ItemType Directory -Force cache/tmp,cache/pip | Out-Null
-$env:TEMP=(Resolve-Path cache/tmp).Path; $env:TMP=$env:TEMP
-$env:PIP_CACHE_DIR=(Resolve-Path cache/pip).Path
-$env:PYTHONPYCACHEPREFIX=(Join-Path (Get-Location) 'cache/pycache')
+python scripts/show_results.py
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m pip check
 ```
 
-Do not recreate the already working shared environment here. run.ps1 uses local .venv,
-otherwise the existing sibling project interpreter, without modifying v2.
-Replace python below with your venv Python, or use run.ps1 on this computer.
-Installed environment passes pip check; a separate clean installation was not tested.
+## 데이터와 재현 범위
 
-## Verification and reproduction from saved keypoints
+[UCF101](https://www.crcv.ucf.edu/research/data-sets/ucf101/)에서 선택한 세 동작과 직접 촬영한 세 편을 사용했다. 공식 UCF101 벤치마크와 평가 방식이 다르다. 원본 그룹을 기준으로 학습과 검증, 테스트를 분리했다. 동일인이 여러 그룹에 등장할 가능성은 있다.
+
+공개용 자료에는 라벨(data/label.json), 분할 목록, 평가 수치, 구간별 점수, 학습 기록과 모델 가중치가 있다. 공개를 허락한 직접 촬영 영상의 관절 좌표 3개는 poses/에 포함했다. 원본 영상, 시연 영상, UCF101의 관절 좌표 및 학습 배열은 제외했다. 현재 자료만으로 저장된 결과를 확인할 수 있다. 원래 학습과 영상 시연을 재현하려면 아래 자료를 별도로 확보해야 한다.
+
+1. **좌표 추출**. 사용 권한이 있는 UCF101 원본을 준비한다. data/course_v4/development_manifest.json의 각 레코드에 있는 keypoints_path에 해당 NPZ를 복원한다. 직접 추출하는 경우 아래 예시에서 실제 경로를 지정한다. 재추출한 파일은 기존 파일과 해시가 다를 수 있다.
+2. **데이터 구성 및 학습**. 별도 복사본에서만 아래 순서로 실행한다. 보관한 E07을 덮어쓰지 않는다. 제출 자료는 기존 가중치로 작성했다.
 
 ```powershell
-python -m unittest discover -s tests -v
-python scripts/verify_v4.py
-python scripts/verify_final.py
+python scripts/p1_extract.py --video INPUT.avi --output OUTPUT.npz
 python scripts/rebuild_v4.py --run E07_expanded --output data/reproduction/E07.npz
+python scripts/p3_train.py --dataset data/reproduction/E07.npz --output results/reproduction
 ```
 
-29 local tests pass. verify_v4 recomputes 18 validation and 2 fresh-test decisions
-with confidence rtol1e-6/atol1e-7 and hash/group checks. Rebuilt arrays match originals.
-A relocated directory WITHOUT professor source reproduced full E07 training and
-identical validation predictions. PortableMLP matches the reference architecture.
-Cross-platform bitwise equality is not promised.
-verify_final checks the three cumulative test predictions and preserves all 15 previous
-demo predictions. No evaluation command trains or changes weights. E07 is FINAL.
-Archived training syntax, ONLY for a separate authorized reproduction copy, not to run
-on this final project: `python scripts/p3_train.py --dataset data/reproduction/E07.npz --output results/reproduction`.
-Training was verified in the earlier course_v4 run and was NOT repeated in final preparation.
-
-The full LOCAL archive contains poses. GitHub staging omits rights-uncleared poses.
-Restore authorized NPZs at relative keypoints_path entries in development_manifest.json,
-new_test_manifest.json, final_test_update/manifest.json and demo_manifest.json before verification.
-For E06/E08 reproduction, change --run and use different new output names.
-Do not remove selection.json to tune on exposed tests. Reproduction is not a new experiment.
-
-## Pipeline
-
-Raw extraction:
-`python scripts/p1_extract.py --video path/to/authorized.avi --output data/new_raw/clip.npz`
-
-Preserve all frames, timestamps, 33-point estimated hip-relative XYZ (Y up), image XY,
-visibility and source hash. ≥95% detection and ≥80% reliable left OR right
-shoulder/elbow/wrist/hip/knee/ankle chain, visibility≥.5 and in-frame XY.
-Only bounded gaps≤.12s interpolate; persistent uncertainty is masked.
-Review actual motion separately. 30-frame windows at25Hz, stride15, no invalid-run
-bridging. Mean/std fit on training only. No per-frame ground anchoring:
-hip-relative coordinates cannot measure absolute jump height.
-Archived SG uses odd windows up to11, order3, reliable runs only.
-E06–E08 add no SG; MediaPipe internal smoothing is common.
-
-Professor MLP: flatten30×99, Linear2970→128, ReLU, Linear128→64, ReLU, Linear64→3.
-Adam.001, batch16, 30epochs, seed42, unweightedCE. Earliest best video validation epoch.
-E08: 10 features +10support flags per frame (30×119). Knee/hip/arm angles,
-knee asymmetry, ankle spacing/height difference, joint speed. Torso normalization.
-Feature statistics fit observed training only. Unsupported normalized values zero
-with explicit support flags. No extra network added. Analytic test fixtures are not experiments.
-
-## Demo
-
-Provide original videos privately at paths in results/course_v4/final_test_update/demo_manifest.json:
-normally ../private_videos/UCF101/selected_verified/UCF-101/<class>/<video_id>.avi.
+3. **동작 시연**. 영상 없이 결과를 살펴보려면 python scripts/show_results.py를 실행한다. 최종 시연은 총 70.8초다. 직접 촬영한 원본과 관절 추적 화면을 정상 속도 및 0.5배속으로 54.8초간 보여 준다. UCF101 비교 장면은 동작별 3초씩 총 9초이며 마지막 7초는 결과 요약이다. 화면의 예측은 영상 전체에 대한 판정이다. 아래 명령은 기존 UCF101 시연용이다. 기존 비교 영상을 재현하려면 results/course_v4/final_test_update/demo_manifest.json의 video_relative_to_workspace에 맞춰 저장소 상위 폴더에 원본을 준비하고, 저장소 내부 keypoints_path에 해당 좌표를 복원한다. 별도 작업 폴더에서 다음 명령으로 기존 예측을 표시한다.
 
 ```powershell
-python scripts/demo_v4.py --workspace .. --results results/course_v4/final_test_update --test-manifest data/course_v4/final_test_update/manifest.json --output ../Final_Submission/course_v4_final/demo_reproduction.mp4
+New-Item -ItemType Directory -Path cache/demo
+Copy-Item results/course_v4/final_test_update/demo_manifest.json,results/course_v4/final_test_update/demo_only_predictions.json cache/demo/
+python scripts/demo_v4.py --workspace .. --results cache/demo --test-manifest data/course_v4/final_test_update/manifest.json --output cache/demo/ucf.mp4
 ```
 
-This verifies source hashes and uses recomputed frozen-E07 predictions. It refuses
-existing output. Original end-to-end render and all-frame decode completed.
-Offline whole-clip prediction is not causal real-time recognition.
-The 13 historical scenes cannot count as wholly fresh evaluation.
+4. **직접 촬영 영상 확인**. 설치 후 `python evaluate.py`를 실행하면 poses/에 포함된 세 NPZ로 기존 E07의 예측과 품질 미달 기록을 검증한다. 원본을 사용하는 경우 poses/가 없는 별도 복사본에서 python evaluate.py "PRIVATE_VIDEO_FOLDER"로 실행한다. 원본 및 좌표 해시가 기록과 다른 경우 검증을 중단한다. 얼굴이 포함된 시연은 E-class에서만 제공한다.
 
-## File map and safety
+## 실험 기록
 
-data/course_v4: screening, source manifests, raw candidates and tensor datasets.
-results/course_v4/E06_control, E07_expanded, E08_features: weights/config/history/metrics.
-selection.json: frozen choice/hash. experiment_comparison.json: four-part records.
-portability_check.json: relocated training receipt. demo_provenance.json: actual timeline.
-../Final_Submission/course_v4_final: final 19-slide PPT, PDF (17 body pages), MP4, local ZIP and clean GitHub staging.
-../Final_Submission/course_v4 remains unchanged as the previous delivered backup.
-Older scripts remain historical; do not run their packagers against earlier delivery paths.
-Use v4 scripts above. Full local backup is NOT a GitHub upload.
+초기 E01–E05는 검증 3편 중 2편을 맞혔다. E06–E08은 같은 6편을 검증에 사용했다. E06은 3편을 맞혔고 스쿼트 학습 영상 3편을 추가한 E07은 5편을 맞혔다. 동작 특징을 추가한 E08도 5편을 맞혀 입력이 단순한 E07을 선택했다. UCF101 테스트 후보 중 g13은 검출률 0%, g23은 발이 잘려 제외했다. 이전에 분석한 시연 영상은 신규 테스트로 집계하지 않았다.
 
-## Sources and unresolved submission requirements
-
-UCF101: https://www.crcv.ucf.edu/research/data-sets/ucf101/
-Soomro, Zamir and Shah (2012), UCF101: A Dataset of 101 Human Action Classes From Videos in The Wild.
-Official documentation warns same-group clips originate from one long video.
-This is a custom three-class subset, not the official UCF benchmark protocol.
-Research availability does not establish blanket rights to redistribute footage,
-screenshots, derived poses or professor source. Do not apply Zenodo's CC license.
-
-No self-recorded tests were supplied. Benchmark footage addresses the shortage;
-no personal excuse was invented. Instructor acceptance and media/derivative sharing
-permissions remain pending. A supplementary JumpingJack group now supplies minimal class coverage.
-GitHub repository uploaded as Private: https://github.com/zkq1221/AI-Fitness-Action-Recognition
-Private visibility is not a copyright license.
-Guide requests Public at final submission; owner approval and rights review are required.
-Submission instructions are retained locally and excluded from GitHub because they contain personal information. Week 14 requires a real repository screenshot; final submission requires the report PDF, demo MP4 and a public repository after rights review. No course submission is claimed here.
-Latest student-provided deadline: 20 December2026 23:59 (updates old PDF date).
-PDF uses rendered pages; PPT text/tables are editable. The final update passed the
-presentation finalizer and all-page visual review. Earlier v4 had a reference-font
-inheritance validator limitation, documented in its preserved historical receipt.
+- results/historical_experiment_comparison.json 및 results/course_v4/experiment_comparison.json에 실험별 진단, 변경, 결과와 해석을 기록했다.
+- results/course_v4/selection.json에 선택 근거와 모델 해시가 있다. E07_expanded/best_mlp.pth가 최종 가중치다.
+- results/course_v4/final_test_update/combined_test_predictions.json과 self_test.json에 두 평가를 별도로 보관한다. 표본은 각각 동작별 한 편으로 제한된다.
